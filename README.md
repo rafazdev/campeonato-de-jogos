@@ -1,7 +1,11 @@
 # Campeonatos de Jogos
 
 Sistema web para gerenciamento de jogos e partidas de campeonatos, desenvolvido em Java com Spring Boot e templates JTE.
-
+GRUPO: 
+JESSÉ DAVID
+JOÃO PEDRO VIEIRA
+KAUÃ LEVIK
+RAFAEL MARINHO
 ## Tecnologias Utilizadas
 
 - **Java 21**
